@@ -18,7 +18,9 @@ The first thing I added to the game was basic player movement using the W,A,S,D 
 
 Once the player was up and running the next big part was adding in enemies for the player to encounter. I created patrol AIs to move back and forth over some of the platforms to create obstacles for the player. The process for creating the patrol enemy went with little error and implementing them into the game went smoothly. Since the enemies are placed atop the small platforms they are designed to detect the edges in order to keep them from falling off the world.
 
-Player death and respawn was next on the list. I ran into a few issues when setting up the respawn system for my player as the instantiate kept cloning the player everytime they respawned.
+Player death and respawn was next on the list. I ran into a few issues when setting up the respawn system for my player as the instantiate kept cloning the player everytime they respawned. To fix this I changed the way player death worked and instead of respawning upon death, the scene would instead reset. This worked as there were no objects such as saved collectibles contained in the scene which would affect its reset. 
+
+A simple starting screen was also added to the game to allow players to choose from a 'play' and 'quit' options. 
 
 
 ![](https://media.discordapp.net/attachments/819594650247102464/822262991780446248/LVL.png)
