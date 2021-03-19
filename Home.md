@@ -3,8 +3,9 @@
 Assests used in level design:
 https://assetstore.unity.com/packages/2d/environments/nature-pixel-art-base-assets-free-151370
 
-Inital design ideas:
+For my level I chose to emulate a simple 2D platformer. My level design is influenced by that of traditional or even older looking games. To keep the player from getting bored following a simple A to B, there are patrol enemies throughout the level itself. The goal of the level is simple to travel from the start of the level to the end with miniamal casualties.
 
+Inital design ideas:
 * I wanted my level to emulate that of an old mario level regarding its design.
 * Bright colours with a simplistic and neat design
 * Simple platforming with left to right sidescrolling
