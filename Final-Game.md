@@ -1,5 +1,8 @@
 Final game design:
 
+* Main camera set to follow player
+* Secondary camera shows full level, zoomed out
+
 ![](https://cdn.discordapp.com/attachments/819594650247102464/822255691065458768/Screenshot_24.png)
 
 
